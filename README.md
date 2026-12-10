@@ -1,2 +1,59 @@
-# Titanic-data-cleaning
-An end-to-end data preprocessing project using the Titanic dataset, covering data exploration, missing value handling, duplicate detection, outlier analysis, categorical encoding, and numerical feature scaling with Python, Pandas, NumPy, Matplotlib, and Seaborn.
+Titanic Dataset – Data Cleaning & Preprocessing
+
+Project Overview
+
+This project focuses on cleaning and preprocessing the Titanic dataset to prepare raw data for machine learning applications.
+
+The objective is to understand real-world data preprocessing techniques and transform an unstructured dataset into a clean, consistent, and machine-learning-ready format.
+
+Objectives
+
+- Explore and understand the dataset.
+- Identify and handle missing values.
+- Detect duplicate records.
+- Visualize and handle outliers using the IQR method.
+- Convert categorical features into numerical representations.
+- Apply normalization and standardization to numerical features.
+
+Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Google Colab
+
+Project Workflow
+
+1. Data loading and exploration
+2. Missing value analysis and treatment
+3. Duplicate detection
+4. Outlier visualization and IQR capping
+5. Categorical encoding using One-Hot Encoding
+6. Numerical feature scaling using Min-Max Scaling and Standardization
+7. Exporting the preprocessed dataset
+
+Repository Contents
+
+File| Description
+"Task1_data_cleaning_processing (1).ipynb"| Complete Python implementation
+"Titanic_Preprocessed.csv"| Final encoded and normalized dataset
+".gitignore"| Git ignored-file configuration
+
+Results
+
+- Processed 891 passenger records.
+- Created a dataset containing 24 columns after categorical encoding.
+- Handled missing values and applied IQR-based outlier capping.
+- Applied normalization and standardization to selected numerical features.
+
+Learning Outcomes
+
+This project provided practical experience in data exploration, data cleaning, missing value treatment, outlier handling, categorical encoding, and feature scaling.
+
+---
+
+Task: 01 – Data Cleaning & Preprocessing
+Dataset: Titanic Dataset
