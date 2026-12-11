@@ -57,3 +57,59 @@ This project provided practical experience in data exploration, data cleaning, m
 
 Task: 01 – Data Cleaning & Preprocessing
 Dataset: Titanic Dataset
+
+
+
+
+---
+
+Task 2 – Exploratory Data Analysis (EDA)
+
+Objective
+
+To understand the Titanic dataset using statistics and visualizations.
+
+Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Plotly
+
+Work Performed
+
+1. Generated summary statistics (mean, median, standard deviation, etc.).
+2. Created histograms and boxplots for numerical features.
+3. Used pairplots and correlation matrices to analyze feature relationships.
+4. Identified patterns, trends, and anomalies in the dataset.
+5. Made basic feature-level inferences from visualizations.
+
+Dataset
+
+Titanic Dataset
+
+Files Included
+
+- "Titanic_EDA_task2.ipynb" – Jupyter Notebook containing Task 2 EDA work.
+- "Titanic_Preprocessed.csv" – Preprocessed Titanic dataset.
+
+Learning Outcomes
+
+- Data visualization
+- Descriptive statistics
+- Pattern recognition
+- Understanding feature relationships
+- Identifying anomalies in data
+
+Conclusion
+
+Completed Task 2 – Exploratory Data Analysis using Python libraries to understand the Titanic dataset through statistical analysis and visualizations.
+
+---
+
+
+
+
+
+
